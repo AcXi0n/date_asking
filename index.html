@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Cadeau</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <noscript>Essaie de changer d'appareil, ça ne marchera pas correctement sur celui-là</noscript>
+        <main>
+            <section id="section-gift" class="screen active">
+                <h1>Hugo t'a envoyé un cadeau</h1>
+                <button type="button" class="gift" aria-label="Ouvrir le cadeau" onclick="openGift()">
+                    <span class="gift-surprise">✉️</span>
+                    <span class="gift-box"></span>
+                    <span class="gift-lid">
+                        <span class="gift-bow"></span>
+                    </span>
+                </button>
+            </section>
+
+            <section id="section-propose" class="screen">
+                <div class="enveloppe">
+                    <img class="env-gif" src="cars_light.gif" alt="GIF Cars">
+                    <span class="env-devant"></span>
+                    <span class="env-rabat"></span>
+                </div>
+                <h1>Lilou est ce que ça te dirait une sortie avec moi ?</h1>
+                <div class="actions">
+                    <button type="button" id="acceptButton" class="btn btn-yes" onclick="goSection('section-idea')">Oui</button>
+                    <button type="button" id="refuseButton" class="btn btn-no" onclick="nextRefuse()">Non</button>
+                </div>
+            </section>
+
+            <section id="section-idea" class="screen">
+                <h1>Qu'est ce qui te plairais ?</h1>
+                    <div class="actions actions-vertical">
+                        <button class="btn btn-choice" data-image="art.png" data-alt="Date artistique" onclick="chooseIdea(this)">Un date artistique</button>
+                        <button class="btn btn-choice" data-image="parc.png" data-alt="Sortie au parc" onclick="chooseIdea(this)">Une sortie au parc</button>
+                        <button class="btn btn-choice" data-image="enigme.png" data-alt="Escape game" onclick="chooseIdea(this)">Un escape game</button>
+                        <button class="btn btn-choice" data-image="carte.png" data-alt="Activité mystère" onclick="chooseIdea(this)">Une activité mystère</button>
+                    </div>
+            </section>
+
+            <section id="section-date" class="screen">
+                <h1>À toi de me proposer une date maintenant !</h1>
+                <div class="galerie">
+                    <img id="image-choix" src="" alt="">
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
